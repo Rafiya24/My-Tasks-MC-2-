@@ -1,0 +1,136 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.container {
+  height: 100vh;
+  background-color: #000000;
+  display: flex;
+}
+.left-container {
+  height: 100vh;
+  width: 30vw;
+  background-color: #131213;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 200px;
+  padding-bottom: 200px;
+}
+.heading {
+  font-size: 20px;
+  font-family: roboto;
+  color: #f3aa4e;
+}
+.label {
+  font-size: 12px;
+  font-family: roboto;
+  color: #ffffff;
+}
+.input {
+  height: 25px;
+  width: 200px;
+  border: 2px solid #ffffff;
+  border-radius: 2px;
+  color: #64748b;
+}
+.button {
+  height: 27px;
+  width: 100px;
+  border-radius: 4px;
+  color: #ffffff;
+  font-size: 13px;
+  padding: 2px;
+  font-family: roboto;
+  background-color: #f3aa4e;
+  border: none;
+}
+.right-container {
+  width: 70vw;
+  padding: 20px;
+}
+.tags-tasks {
+  font-size: 23px;
+  font-family: roboto;
+  color: #ffffff;
+}
+.btn-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 60vw;
+}
+.tag-btn {
+  height: 30px;
+  min-width: 70px;
+  max-width: 100%;
+  padding: 5px;
+  font-size: 12px;
+  font-family: roboto;
+  color: #ffffff;
+  border: 1px solid #ffffff;
+  border-radius: 20px;
+  background-color: transparent;
+}
+.active-tag {
+  height: 30px;
+  min-width: 70px;
+  max-width: 100%;
+  padding: 5px;
+  font-size: 12px;
+  font-family: roboto;
+  color: #ffffff;
+  border-radius: 20px;
+  background-color: #f3aa4e;
+}
+.list-container {
+  height: 80vh;
+  width: 65vw;
+  padding: 2px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+.list-item {
+  height: 50px;
+  width: 62vw;
+  background-color: #323f4b;
+  padding-left: 10px;
+  padding-right: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 3px;
+}
+.text {
+  font-size: 15px;
+  font-family: roboto;
+  color: #ffffff;
+}
+.the-tag {
+  height: 30px;
+  min-width: 70px;
+  max-width: 100%;
+  padding: 5px;
+  font-size: 12px;
+  font-family: roboto;
+  color: #ffffff;
+  border-radius: 20px;
+  background-color: #f3aa4e;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.ul {
+  list-style-type: none;
+}
